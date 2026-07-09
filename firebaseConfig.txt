@@ -1,0 +1,12 @@
+{
+  "projectId": "business-tool-17a75",
+  "appId": "1:450077701201:web:efb9d94e40002a555b3470",
+  "databaseURL": "https://business-tool-17a75-default-rtdb.firebaseio.com",
+  "storageBucket": "business-tool-17a75.firebasestorage.app",
+  "apiKey": "AIzaSyCfYNp7v9YLS-4nl3HzdLZTRa0LmsBron4",
+  "authDomain": "business-tool-17a75.firebaseapp.com",
+  "messagingSenderId": "450077701201",
+  "measurementId": "G-TSJ4CFGKRP",
+  "projectNumber": "450077701201",
+  "version": "2"
+}
